@@ -1,21 +1,21 @@
 {
-  "version": "1.4.5-f81c871-canary",
+  "version": "1.4.5-de7e147-canary",
   "platforms": {
     "x86_64-linux": {
-      "url": "https://atlasbinaries.com/atlas/atlas-linux-amd64-v1.4.5-f81c871-canary",
-      "sha256": "16nn2hs8g0qdsr7gsd8nwqs58ccg9jzz84lnp5w5mcr0vppcklfg"
+      "url": "https://atlasbinaries.com/atlas/atlas-linux-amd64-v1.4.5-de7e147-canary",
+      "sha256": "0k95hgiabpvw0zch34z5syl72x8qy5vn2hhav5c2gkk2j2zwvsai"
     },
     "aarch64-linux": {
-      "url": "https://atlasbinaries.com/atlas/atlas-linux-arm64-v1.4.5-f81c871-canary",
-      "sha256": "04i0bn9b3hmybxd2iwch9klvgls42a7sh7fdiz1mb557c5mcgsx3"
+      "url": "https://atlasbinaries.com/atlas/atlas-linux-arm64-v1.4.5-de7e147-canary",
+      "sha256": "0cc25518v0hpbifdmihbfgp776pzwa7jrszg5y0yncgyc4cpbkiz"
     },
     "x86_64-darwin": {
-      "url": "https://atlasbinaries.com/atlas/atlas-darwin-amd64-v1.4.5-f81c871-canary",
-      "sha256": "0nrifaqyy0cjcsvsw5a3nswbb4sc2iwk7mmpafw214wfy0qcdqx9"
+      "url": "https://atlasbinaries.com/atlas/atlas-darwin-amd64-v1.4.5-de7e147-canary",
+      "sha256": "0y00r26bhy6gcyy07jqdiksp841lyl7djrfiyjlh4d6fagd36i7c"
     },
     "aarch64-darwin": {
-      "url": "https://atlasbinaries.com/atlas/atlas-darwin-arm64-v1.4.5-f81c871-canary",
-      "sha256": "01si30ij0k4ldfcvsf058x03jcwl77d1yv7xgmk7yfzqkirk8p6j"
+      "url": "https://atlasbinaries.com/atlas/atlas-darwin-arm64-v1.4.5-de7e147-canary",
+      "sha256": "06q9jazx4vy3s3m7dym5k1b94qi90mc47j7fa1v2fn1dlbszk42b"
     }
   }
 }
